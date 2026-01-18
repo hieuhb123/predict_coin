@@ -1,0 +1,38 @@
+# Environment variables
+.env
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+.venv/
+env/
+ENV/
+
+# Logs
+*.log
+trading_bot.log
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Binance data
+*.csv
+data/
+
+test.ipynb
+# ML Models (trained models, scalers)
+models/
+*.h5
+*.pkl
+*.joblib
+
